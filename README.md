@@ -1,1 +1,1 @@
-# tkinter-maze-solver
+#maze-solver using search algoritthm
